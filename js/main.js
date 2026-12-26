@@ -262,7 +262,6 @@ function iniciar() {
       <ul class="m-list">${s.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
       <div class="m-meta">
         <div><span class="mono">Ideal para</span><span>${esc(s.paraQuem)}</span></div>
-        <div><span class="mono">Prazo médio</span><span>${esc(s.prazo)}</span></div>
       </div>
       <div class="m-actions">
         <button type="button" class="btn btn-primary" data-start="${esc(s.chip)}">Começar um projeto →</button>
@@ -304,7 +303,6 @@ function iniciar() {
         <ul class="m-list">${s.items.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
         <div class="m-meta">
           <div><span class="mono">Ideal para</span><span>${esc(s.paraQuem)}</span></div>
-          <div><span class="mono">Prazo médio</span><span>${esc(s.prazo)}</span></div>
         </div>
       </div>
     </article>`).join('');
