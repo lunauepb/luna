@@ -88,7 +88,7 @@ site-header,site-footer{display:contents}
 
 /* serviços */
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap}
-.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:48px}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:48px}
 .svc{position:relative;overflow:hidden;padding:28px;display:flex;flex-direction:column;gap:14px;min-height:300px;text-align:left;cursor:pointer;transition:border-color .2s,transform .2s,background .2s}
 .svc > *{position:relative}
 .svc::before{content:"";position:absolute;inset:0;background:radial-gradient(240px circle at var(--mx,50%) var(--my,0%),rgba(167,139,250,.18),transparent 65%);opacity:0;transition:opacity .3s;pointer-events:none}

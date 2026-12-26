@@ -5,21 +5,25 @@ window.LUNA = (() => {
 
   const SERVICES = [
     { title: 'Desenvolvimento de software', chip: 'Software sob medida',
-      desc: 'Sistemas personalizados, plataformas web, aplicativos e portais.',
-      items: ['Sistemas personalizados para a sua operação', 'Plataformas web e painéis', 'Aplicativos Android e iOS', 'Portais e áreas do cliente'],
-      prazo: '4 a 14 semanas', paraQuem: 'Empresas, startups e projetos sociais' },
+      desc: 'Sites, sistemas personalizados, plataformas web, aplicativos e portais.',
+      items: ['Sites institucionais, landing pages e plataformas web', 'Sistemas personalizados para a sua operação', 'Aplicativos Android e iOS', 'Portais e áreas do cliente'],
+      paraQuem: 'Negócios locais, empresas, startups e projetos sociais' },
     { title: 'Automação de processos', chip: 'Automação',
-      desc: 'Automatização de planilhas, relatórios, tarefas repetitivas e processos administrativos.',
-      items: ['Planilhas que se atualizam sozinhas', 'Relatórios gerados automaticamente', 'Integração entre sistemas que você já usa', 'Rotinas administrativas sem retrabalho'],
-      prazo: '2 a 3 semanas', paraQuem: 'Quem perde horas com trabalho manual' },
+      desc: 'Automatização de planilhas, integrações entre sistemas, tarefas repetitivas e rotinas administrativas.',
+      items: ['Planilhas e cadastros que se atualizam sozinhos', 'Integração entre sistemas e ferramentas que você já usa', 'Envio automático de avisos, documentos e confirmações', 'Rotinas administrativas sem trabalho manual repetitivo'],
+      paraQuem: 'Quem perde horas com trabalho manual' },
     { title: 'Inteligência artificial', chip: 'Inteligência artificial',
       desc: 'Chatbots, assistentes inteligentes, agentes de IA e processamento de documentos.',
-      items: ['Chatbots de atendimento', 'Assistentes inteligentes para a equipe', 'Agentes de IA que executam tarefas', 'Leitura e extração de dados de documentos'],
-      prazo: '3 a 8 semanas', paraQuem: 'Atendimento, operações e documentos' },
+      items: ['Chatbots de atendimento no WhatsApp e no site', 'Assistentes inteligentes para a equipe', 'Agentes de IA que executam tarefas', 'Leitura e extração de dados de documentos'],
+      paraQuem: 'Atendimento, operações e documentos' },
+    { title: 'Dados e dashboards', chip: 'Dados e dashboards',
+      desc: 'Painéis de indicadores, relatórios automáticos e análise de dados para apoiar decisões.',
+      items: ['Dashboards em Power BI, Looker Studio ou web', 'Painéis de indicadores (KPIs) para acompanhar resultados', 'Relatórios automáticos a partir de planilhas e bancos', 'Tratamento e análise de dados para apoiar decisões'],
+      paraQuem: 'Gestores que querem decidir com base em dados' },
     { title: 'Consultoria tecnológica', chip: 'Consultoria',
       desc: 'Diagnóstico de problemas, levantamento de requisitos e planejamento de soluções digitais.',
-      items: ['Diagnóstico de problemas', 'Levantamento de requisitos', 'Planejamento de soluções digitais', 'Escolha das tecnologias certas'],
-      prazo: '2 semanas', paraQuem: 'Quem quer planejar antes de investir' }
+      items: ['Diagnóstico de gargalos e oportunidades digitais', 'Levantamento de requisitos e escopo do projeto', 'Planejamento e arquitetura de soluções digitais', 'Escolha das tecnologias e ferramentas certas'],
+      paraQuem: 'Quem quer planejar antes de investir' }
   ];
 
   const CASES = [
